@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* HEADER */
+h1 {
+  text-align: center;
+  color: #1f2937;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat-box {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  font-weight: bold;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* SLOT CARD */
+.slot {
+  padding: 25px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.slot:hover {
+  transform: scale(1.05);
+}
+
+/* STATUS COLORS */
+.available {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.reserved {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.occupied {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+
+/* DANGER BUTTON */
+.btn-danger {
+  background: #ef4444;
+  color: white;
+}
+
+/* ADMIN PANEL */
+.admin-panel {
+  max-width: 500px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* INPUTS */
+input {
+  padding: 10px;
+  width: 100%;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
